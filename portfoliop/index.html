@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Naushad Alam | Portfolio</title>
+    <meta name="claude:search"
+        content="Personal portfolio of Naushad Alam, a computer science student. It shows skills, projects, education, certificates and contact links, with a 3D tilting photo and scroll animations.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav><b><a href="#"><img src="images/avatar.jpg" alt="">Naushad Alam</a>
+        </b><button id="mb" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+        <div id="menu"><a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+    <div class="hero">
+        <div class="top">
+            <div class="intro">
+                <h1>Hi, I’m <span>Naushad Alam</span></h1>
+                <p>I build web applications with HTML, CSS, JavaScript and React,<br>and I write programs in Java and
+                    Python.</p>
+            </div>
+        </div>
+        <canvas id="pc" aria-label="3D computer, drag to rotate"></canvas><a class="mouse" href="#about"
+            aria-label="Scroll down"></a>
+    </div>
+    <main>
+        <section id="about"><small>INTRODUCTION</small>
+            <h2>Overview.</h2>
+            <div class="about">
+                <div class="ph"><img id="me" src="images/photo.webp" alt="Photo of Naushad Alam"></div>
+                <p>I am a B.Tech Computer Science and Engineering student in my 3rd year, from Gopalganj, Bihar. I came
+                    to B.Tech after ITI and a diploma, and I take part in hackathons and ideathons. I’m looking for
+                    internship and job opportunities.</p>
+            </div>
+            <ul class="roles">
+                <li class="role tilt"><span class="lg"><svg stroke="currentColor" fill="currentColor" stroke-width="0"
+                            viewBox="0 0 640 512" color="#00cea8" style="color:#00cea8" height="52" width="52"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M255.03 261.65c6.25 6.25 16.38 6.25 22.63 0l11.31-11.31c6.25-6.25 6.25-16.38 0-22.63L253.25 192l35.71-35.72c6.25-6.25 6.25-16.38 0-22.63l-11.31-11.31c-6.25-6.25-16.38-6.25-22.63 0l-58.34 58.34c-6.25 6.25-6.25 16.38 0 22.63l58.35 58.34zm96.01-11.3l11.31 11.31c6.25 6.25 16.38 6.25 22.63 0l58.34-58.34c6.25-6.25 6.25-16.38 0-22.63l-58.34-58.34c-6.25-6.25-16.38-6.25-22.63 0l-11.31 11.31c-6.25 6.25-6.25 16.38 0 22.63L386.75 192l-35.71 35.72c-6.25 6.25-6.25 16.38 0 22.63zM624 416H381.54c-.74 19.81-14.71 32-32.74 32H288c-18.69 0-33.02-17.47-32.77-32H16c-8.8 0-16 7.2-16 16v16c0 35.2 28.8 64 64 64h512c35.2 0 64-28.8 64-64v-16c0-8.8-7.2-16-16-16zM576 48c0-26.4-21.6-48-48-48H112C85.6 0 64 21.6 64 48v336h512V48zm-64 272H128V64h384v256z">
+                            </path>
+                        </svg></span>
+                    <h3>Web Developer</h3>
+                </li>
+                <li class="role tilt"><span class="lg"><svg stroke="currentColor" fill="currentColor" stroke-width="0"
+                            role="img" viewBox="0 0 24 24" color="#ffd343" style="color:#ffd343" height="52" width="52"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z">
+                            </path>
+                        </svg><svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 384 512"
+                            color="#ff8a3d" style="color:#ff8a3d" height="52" width="52"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M277.74 312.9c9.8-6.7 23.4-12.5 23.4-12.5s-38.7 7-77.2 10.2c-47.1 3.9-97.7 4.7-123.1 1.3-60.1-8 33-30.1 33-30.1s-36.1-2.4-80.6 19c-52.5 25.4 130 37 224.5 12.1zm-85.4-32.1c-19-42.7-83.1-80.2 0-145.8C296 53.2 242.84 0 242.84 0c21.5 84.5-75.6 110.1-110.7 162.6-23.9 35.9 11.7 74.4 60.2 118.2zm114.6-176.2c.1 0-175.2 43.8-91.5 140.2 24.7 28.4-6.5 54-6.5 54s62.7-32.4 33.9-72.9c-26.9-37.8-47.5-56.6 64.1-121.3zm-6.1 270.5a12.19 12.19 0 0 1-2 2.6c128.3-33.7 81.1-118.9 19.8-97.3a17.33 17.33 0 0 0-8.2 6.3 70.45 70.45 0 0 1 11-3c31-6.5 75.5 41.5-20.6 91.4zM348 437.4s14.5 11.9-15.9 21.2c-57.9 17.5-240.8 22.8-291.6.7-18.3-7.9 16-19 26.8-21.3 11.2-2.4 17.7-2 17.7-2-20.3-14.3-131.3 28.1-56.4 40.2C232.84 509.4 401 461.3 348 437.4zM124.44 396c-78.7 22 47.9 67.4 148.1 24.5a185.89 185.89 0 0 1-28.2-13.8c-44.7 8.5-65.4 9.1-106 4.5-33.5-3.8-13.9-15.2-13.9-15.2zm179.8 97.2c-78.7 14.8-175.8 13.1-233.3 3.6 0-.1 11.8 9.7 72.4 13.6 92.2 5.9 233.8-3.3 237.1-46.9 0 0-6.4 16.5-76.2 29.7zM260.64 353c-59.2 11.4-93.5 11.1-136.8 6.6-33.5-3.5-11.6-19.7-11.6-19.7-86.8 28.8 48.2 61.4 169.5 25.9a60.37 60.37 0 0 1-21.1-12.8z">
+                            </path>
+                        </svg></span>
+                    <h3>Python &amp; Java Developer</h3>
+                </li>
+                <li class="role tilt"><span class="lg"><svg stroke="currentColor" fill="currentColor" stroke-width="0"
+                            viewBox="0 0 448 512" color="#915eff" style="color:#915eff" height="52" width="52"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M448 73.143v45.714C448 159.143 347.667 192 224 192S0 159.143 0 118.857V73.143C0 32.857 100.333 0 224 0s224 32.857 224 73.143zM448 176v102.857C448 319.143 347.667 352 224 352S0 319.143 0 278.857V176c48.125 33.143 136.208 48.572 224 48.572S399.874 209.143 448 176zm0 160v102.857C448 479.143 347.667 512 224 512S0 479.143 0 438.857V336c48.125 33.143 136.208 48.572 224 48.572S399.874 369.143 448 336z">
+                            </path>
+                        </svg></span>
+                    <h3>Database Learner</h3>
+                </li>
+            </ul>
+        </section>
+        <section><small>WHAT I HAVE STUDIED SO FAR</small>
+            <h2>Education.</h2>
+            <ul class="tl">
+                <li>
+                    <h3>10th, 2020</h3><b>Panchayat High School, Mishrabataraha</b>
+                    <p>Bihar Board, Gopalganj</p>
+                </li>
+                <li>
+                    <h3>ITI, 2020–2022</h3><b>Government ITI Gopalganj</b>
+                    <p>Trade: ICTSM</p>
+                </li>
+                <li>
+                    <h3>Diploma, 2022–2025</h3><b><a href="https://www.gpgopalganj.ac.in/">Government Polytechnic
+                            Gopalganj</a>
+                    </b>
+                    <p>SBTE Bihar</p>
+                </li>
+                <li>
+                    <h3>B.Tech, 3rd year</h3><b>Dronacharya Group of Institutions, Greater Noida</b>
+                    <p>Computer Science and Engineering</p>
+                </li>
+            </ul>
+        </section>
+        <canvas id="balls"
+            aria-label="Skills: HTML, CSS, JavaScript, React, Node.js, Java, Python, SQL, MySQL, MongoDB, Git, GitHub, VS Code, Canva"></canvas>
+        <section id="work"><small>MY WORK</small>
+            <h2>Projects.</h2>
+            <p>Projects I have made. More of my code is on <a href="https://github.com/naushaadalam">GitHub</a>.</p>
+            <ul class="pj">
+                <li class="tilt">
+                    <div class="shot"><span>Hello! How can I help?</span><span class="me">What time is it?</span><span
+                            class="tm"></span><a href="https://github.com/naushaadalam" aria-label="GitHub">↗</a>
+                    </div>
+                    <h3>Virtual Assistant</h3>
+                    <p>Takes commands and helps with everyday tasks.</p>
+                    <em>#assistant </em><em>#project </em>
+                </li>
+                <li class="tilt">
+                    <div class="shot"><strong class="tm"></strong><a href="https://github.com/naushaadalam"
+                            aria-label="GitHub">↗</a>
+                    </div>
+                    <h3>Digital Clock</h3>
+                    <p>Shows the live time on screen.</p>
+                    <em>#clock </em><em>#project </em>
+                </li>
+            </ul>
+        </section>
+        <section><small>MY ACHIEVEMENTS</small>
+            <h2>Certificates.</h2>
+            <ul>
+                <li class="tilt">
+                    <h3>97.93 percentile</h3>
+                    <p>Naukri Campus Young Turks 2026</p>
+                </li>
+                <li class="tilt">
+                    <h3>Build with Bharat 4.0</h3>
+                    <p>PPT round, CodeVerse x KCC</p>
+                </li>
+                <li class="tilt">
+                    <h3>Ideathon, Vibrant 2K26</h3>
+                    <p>GL Bajaj, participation</p>
+                </li>
+                <li class="tilt">
+                    <h3>Startup Sprint 2026</h3>
+                    <p>RGPV Bhopal, participation</p>
+                </li>
+                <li class="tilt">
+                    <h3>Digital Electronics</h3>
+                    <p>AITM, appreciation</p>
+                </li>
+                <li class="tilt">
+                    <h3>Digital Productivity</h3>
+                    <p>NIIT Foundation</p>
+                </li>
+            </ul>
+        </section>
+        <section id="contact" class="ct">
+            <form id="f"><small>GET IN TOUCH</small>
+                <h2>Contact.</h2>
+                <label>Your Name<input id="n" required></label><label>Your Email<input id="em" type="email"
+                        required></label><label>Your Message<textarea id="m" rows="4"
+                        required></textarea></label><button>Send</button>
+            </form>
+            <canvas id="globe" aria-hidden="true"></canvas>
+        </section>
+        <footer class="ic"><a href="mailto:naushadalam64127@gmail.com" aria-label="Email" title="Email"><svg
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="M3 7l9 6 9-6" />
+                </svg></a>
+            <a href="tel:+918709355407" aria-label="Call" title="Call"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" />
+                </svg></a>
+            <a href="https://github.com/naushaadalam" target="_blank" rel="noopener" aria-label="GitHub"
+                title="GitHub"><svg viewBox="0 0 16 16" fill="currentColor">
+                    <path
+                        d="M8 0a8 8 0 00-2.5 15.6c.4.1.5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.300.7.1-.5.3-.9.5-1.100-1.800-.2-3.600-.9-3.600-4 0-.9.300-1.600.800-2.100-.1-.2-.4-1 .1-2.100 0 0 .7-.2 2.200.8a7.500 7.500 0 014 0c1.500-1 2.200-.8 2.200-.8.400 1.100.200 1.900.100 2.100.500.600.800 1.300.800 2.100 0 3.100-1.900 3.700-3.600 3.900.3.300.500.700.500 1.500v2.200c0 .2.100.500.500.400A8 8 0 008 0z" />
+                </svg></a>
+            <a href="https://www.linkedin.com/in/naushad-alam-339284327/" target="_blank" rel="noopener"
+                aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M3 9h4v12H3zM5 3a2.300 2.300 0 110 4.600A2.300 2.300 0 015 3zM10 9h3.800v1.700c.6-1 1.900-2 3.800-2 3 0 3.900 1.900 3.900 4.800V21h-4v-6.600c0-1.500-.3-2.700-1.800-2.700s-1.700 1.200-1.700 2.700V21h-4z" />
+                </svg></a>
+        </footer>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
